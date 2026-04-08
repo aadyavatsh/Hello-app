@@ -1,9 +1,14 @@
-public class HelloApp {
-
+class UC3 {
     public static void main(String[] args) {
 
-        String name = "Aadya";
+        String oops = String.join("\n",
+                " **   **   **   ** ",
+                "*     * *     * *     * *      ",
+                "*     * *     * * * * *  *** ",
+                "*     * *     * *            * ",
+                " **   **  *        *** "
+        );
 
-        System.out.println("Hello, " + name + "!");
+        System.out.println(oops);
     }
 }
