@@ -1,14 +1,17 @@
-public class UC3 {
+public class UC4 {
     public static void main(String[] args) {
 
-        // Default name
-        String name = "World";
+        String message;
 
-        // Check if a name is provided as a command-line argument
+        // Check if arguments are provided
         if (args.length > 0) {
-            name = args[0]; // Use the provided name
+            // Join all names with comma and space
+            message = String.join(", ", args);
+        } else {
+            // Default value
+            message = "World";
         }
 
-        System.out.println("Hello, " + name + "!");
+        System.out.println("Hello, " + message + "!");
     }
 }
